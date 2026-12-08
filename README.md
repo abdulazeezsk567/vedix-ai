@@ -1,19 +1,53 @@
-# 🎈 Blank app template
+# Vedix AI
 
-A simple Streamlit app template for you to modify!
+**Vedix AI** is a Streamlit-based AI web application designed to provide an interactive interface for AI workflows and experimentation.
 
-[![Open in Streamlit](https://static.streamlit.io/badges/streamlit_badge_black_white.svg)](https://blank-app-template.streamlit.app/)
+## Prerequisites
 
-### How to run it on your own machine
+- Python 3.11 or higher
+- `pip`
 
-1. Install the requirements
+## Setup
 
+1. Clone the repository:
+
+   ```bash
+   git clone https://github.com/abdulazeezsk567/vedix-ai.git
+   cd vedix-ai
    ```
-   $ pip install -r requirements.txt
+
+2. (Optional) Create and activate a virtual environment:
+
+   ```bash
+   python -m venv .venv
+   # On Windows
+   .venv\Scripts\activate
+   # On macOS/Linux
+   source .venv/bin/activate
    ```
 
-2. Run the app
+3. Install dependencies:
 
+   ```bash
+   pip install -r requirements.txt
    ```
-   $ streamlit run streamlit_app.py
-   ```
+
+## Usage
+
+Run the Streamlit application locally:
+
+```bash
+streamlit run streamlit_app.py
+```
+
+By default, the app will be available at `http://localhost:8501`.
+
+## Project Structure
+
+- `streamlit_app.py` — Main Streamlit application entry point
+- `requirements.txt` — Python package dependencies
+- `LICENSE` — Apache License 2.0
+
+## License
+
+This project is licensed under the Apache License 2.0. See [LICENSE](LICENSE) for details.
